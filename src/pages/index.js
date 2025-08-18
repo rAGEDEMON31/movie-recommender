@@ -185,9 +185,9 @@ export default function Home() {
           </div>
           
           <div className="flex items-center gap-4">
-          <a href="/about" className="text-sm font-medium hover:text-red-500">
+          <Link href="/about" className="text-sm font-medium hover:text-red-500">
               About
-            </a>
+            </Link>
             <Link href={"/auth/signin"}>
             {/* <button className="px-4 py-2 text-sm font-medium hover:text-red-500" >Sign In</button> */}
             <button className="px-4 py-2 bg-red-500 hover:bg-red-600 text-sm font-medium rounded">

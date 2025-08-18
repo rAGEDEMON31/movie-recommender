@@ -140,15 +140,15 @@ export default function CineScope() {
           </div>
           
           <div className="flex items-center gap-4">
-            <a href="/about" className="text-sm font-medium hover:text-red-500">
+            <Link href="/about" className="text-sm font-medium hover:text-red-500">
               About
-            </a>
-            <a
+            </Link>
+            <Link
               href="/myinfo"
               className="text-sm font-medium hover:text-red-500"
             >
               My Info
-            </a>
+            </Link>
             {/* Show logout if logged in, otherwise show Sign In */}
             {session ? (
               <button

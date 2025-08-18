@@ -36,13 +36,13 @@ export default function About() {
             <span className="text-xl font-bold">Cinescope</span>
           </div>
           <div className="flex items-center gap-4">
-            <a
+            <Link
               href="/"
               onClick={handleHomeClick}
               className="text-sm font-medium hover:text-red-500 cursor-pointer"
             >
               Home
-            </a>
+            </Link>
           </div>
         </div>
       </header>
