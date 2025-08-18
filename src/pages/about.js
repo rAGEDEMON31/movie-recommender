@@ -54,14 +54,14 @@ export default function About() {
             About the Creator
           </span>
           <h1 className="text-4xl font-bold mb-4 text-center drop-shadow">
-            Hi, I'm <span className="text-red-500">Kunal Sampat</span>
+            Hi, I&#39;m <span className="text-red-500">Kunal Sampat</span>
           </h1>
           <p className="text-lg text-gray-300 mb-6 text-center">
             I built{" "}
             <span className="text-red-500 font-semibold">Cinescope</span> to make
-            movie nights effortless and exciting for everyone.Whether you're with
+            movie nights effortless and exciting for everyone.Whether you&#39;re with
             family, friends, or enjoying a solo binge. Just tell us what kind of
-            movie you're in the mood for, and our AI will recommend the perfect
+            movie you&#39;re in the mood for, and our AI will recommend the perfect
             picks tailored to your taste.
           </p>
           <p className="text-gray-400 text-center mb-8">
